@@ -1,17 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-23T16:47:27 IST" name="Default suite" finished-at="2026-03-23T16:47:31 IST" duration-ms="3598">
+  <suite started-at="2026-07-18T23:16:31 IST" name="Default suite" finished-at="2026-07-18T23:16:31 IST" duration-ms="66">
     <groups>
     </groups>
-    <test started-at="2026-03-23T16:47:27 IST" name="Default test" finished-at="2026-03-23T16:47:31 IST" duration-ms="3598">
-      <class name="demoPackage.SampleTest">
-        <test-method signature="sampleTest()[pri:0, instance:demoPackage.SampleTest@34a3d150]" started-at="2026-03-23T16:47:27 IST" name="sampleTest" finished-at="2026-03-23T16:47:31 IST" duration-ms="3548" status="PASS">
+    <test started-at="2026-07-18T23:16:31 IST" name="Default test" finished-at="2026-07-18T23:16:31 IST" duration-ms="66">
+      <class name="demoExample.FirstClass">
+        <test-method signature="openapp()[pri:1, instance:demoExample.FirstClass@145f66e3]" started-at="2026-07-18T23:16:31 IST" name="openapp" finished-at="2026-07-18T23:16:31 IST" duration-ms="10" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- sampleTest -->
-      </class> <!-- demoPackage.SampleTest -->
+        </test-method> <!-- openapp -->
+        <test-method signature="login()[pri:2, instance:demoExample.FirstClass@145f66e3]" started-at="2026-07-18T23:16:31 IST" name="login" finished-at="2026-07-18T23:16:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="logout()[pri:3, instance:demoExample.FirstClass@145f66e3]" started-at="2026-07-18T23:16:31 IST" name="logout" finished-at="2026-07-18T23:16:31 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="logoutall()[pri:3, instance:demoExample.FirstClass@145f66e3]" started-at="2026-07-18T23:16:31 IST" name="logoutall" finished-at="2026-07-18T23:16:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutall -->
+      </class> <!-- demoExample.FirstClass -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
